@@ -1,22 +1,80 @@
 body {
     background-color: pink;
-    
+
 }
-.foto_div{
+
+* {
+    margin: 0;
+}
+
+.serches {
+    grid-column: 2;
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     align-items: center;
-    justify-content: space-between;
-    
+    gap: 4px;
+
 }
-.foto{
-    width: 30vw; 
-    height: 30vh;
-}
-.catalog{
+
+
+
+.catalog {
     display: grid;
+    background-color: rgb(255, 255, 102);
+    width: 20vw;
+    height: 25vh;
+    border-radius: 10px;
+    justify-items: start;
+    align-content: start;
+    gap: 6px;
+    padding: 10px;
+}
+
+.advertisement {
+    background-color: rgb(255, 255, 102);
+    width: 42vh;
+    height: 67vh;
+    border-radius: 10px;
+}
+
+.top {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 10px 12px;
+}
+
+.larp {
+    width: 10vh;
+    height: 3vw;
+    justify-self: start;
+    align-self: start;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: auto 1fr;
     
-    background-color: rgb(255,255,102 );
-    width: 300px; 
-    height: 200px;
+    gap: 12px;
+    padding: 10px;
+    box-sizing: border-box;
+    align-items: start;
+}
+
+
+.right_part {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex-shrink: 0;
+    
+}
+
+.cards {
+    min-height: 85vh;
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+    
 }
