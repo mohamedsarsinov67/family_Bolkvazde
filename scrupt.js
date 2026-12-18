@@ -26,7 +26,8 @@ function Renderclass() {
 
     })
 }
-
+search.addEventListener("input", Renderclass);
+category.addEventListener("change", Renderclass);
 const quest = document.getElementById("questionnaire")
 let Filt = []
 const lest = [{
