@@ -1,10 +1,10 @@
 body {
     background-color: pink;
-
 }
 
 * {
     margin: 0;
+    box-sizing: border-box; 
 }
 
 .serches {
@@ -13,10 +13,7 @@ body {
     flex-direction: column;
     align-items: center;
     gap: 4px;
-
 }
-
-
 
 .catalog {
     display: grid;
@@ -32,7 +29,7 @@ body {
 
 .advertisement {
     background-color: rgb(255, 255, 102);
-    width: 42vh;
+    width: 42vh;   
     height: 67vh;
     border-radius: 10px;
 }
@@ -45,7 +42,7 @@ body {
 }
 
 .larp {
-    width: 10vh;
+    width: 10vh;   
     height: 3vw;
     justify-self: start;
     align-self: start;
@@ -54,27 +51,24 @@ body {
 .content {
     display: grid;
     grid-template-columns: auto 1fr;
-    
     gap: 12px;
     padding: 10px;
     box-sizing: border-box;
     align-items: start;
 }
 
-
 .right_part {
     display: flex;
     flex-direction: column;
     gap: 10px;
     flex-shrink: 0;
-    
 }
 
 .cards {
     min-height: 85vh;
-    background-color: white;
+    background-color: rgb(255, 255, 102); 
     border-radius: 10px;
     padding: 10px;
-    box-sizing: border-box;
-    
+    width: 300px;   
+    height: 200px; 
 }
